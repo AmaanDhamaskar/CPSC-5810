@@ -1,0 +1,4 @@
+,needs_retrieval_accuracy,query_type_accuracy,write_policy_accuracy,compaction_policy_accuracy,abstention_policy_accuracy,stores_micro_precision,stores_micro_recall,stores_micro_f1,stores_exact_match
+heuristic,0.67,0.31,1.0,0.94,0.05,0.3356643356643357,0.35555555555555557,0.34532374100719426,0.06
+finetuned_llama32_3b_adapter,0.67,0.46,1.0,0.95,0.95,0.373015873015873,0.6962962962962963,0.48578811369509045,0.09
+prompted_llama31_8b_heuristics,0.67,0.45,0.03,0.95,0.95,0.39473684210526316,0.5555555555555556,0.46153846153846156,0.18
